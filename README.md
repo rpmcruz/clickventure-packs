@@ -29,4 +29,7 @@ who have nothing to do with this project.
 | Zork I | Marc Blank and Dave Lebling | 1980 | [GitHub](https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork1.z5) |
 | Zork II | Dave Lebling, Marc Blank | 1981 | [GitHub](https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork2.z5) |
 
+Titles, authors, years, genres and ratings come from the members of the [Interactive Fiction Database](https://ifdb.org),
+under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/us/); the average ratings are rounded.
+
 Is one of these games yours, and you do not want pictures for it here? Please open an issue, and they go.
