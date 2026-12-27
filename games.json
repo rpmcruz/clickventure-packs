@@ -1,0 +1,322 @@
+[
+ {
+  "slug": "beautycold",
+  "title": "A Beauty Cold and Austere",
+  "author": "Mike Spivey",
+  "year": "2017",
+  "genre": "Surreal/Educational",
+  "licence": "",
+  "id": "bdacede0ffeed5fff5611c788bb52296",
+  "engine": "glulx",
+  "pack": "beautycold.json",
+  "picture": "beautycold.webp",
+  "bytes": 17740785,
+  "version": "6afc9683deaf",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/glulx/A_Beauty_Cold_and_Austere.gblorb",
+   "from": "the IF Archive",
+   "bytes": 2007296,
+   "sha256": "8589b26ef96caf291f0f39ce8c5bb56441b41c34f71ddaeb1a6a7db40f57db92"
+  }
+ },
+ {
+  "slug": "babel",
+  "title": "Babel",
+  "author": "Ian Finley",
+  "year": "1997",
+  "genre": "Mystery/Science Fiction",
+  "licence": "",
+  "id": "f3a9c1a82245c21dc03d520ec2f731c8",
+  "engine": "tads2",
+  "pack": "babel.json",
+  "picture": "babel.webp",
+  "bytes": 6187980,
+  "version": "fd8f602c47e1",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/tads/Babel31.gam",
+   "from": "the IF Archive",
+   "bytes": 465717,
+   "sha256": "4da0dea410476017c452eeeb947ac60557924fe66771054c96c5fa11fc2ec271"
+  }
+ },
+ {
+  "slug": "beanstalk",
+  "title": "Beanstalk the and Jack",
+  "author": "David Welbourn",
+  "year": "2008",
+  "genre": "Children's/Fantasy",
+  "licence": "",
+  "id": "006e359b4f3aaad5fb8ebdd6c4b90b2e",
+  "engine": "adrift",
+  "pack": "beanstalk.json",
+  "picture": "beanstalk.webp",
+  "bytes": 1228361,
+  "version": "4135aebe43f1",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/adrift/Beanstalk.taf",
+   "from": "the IF Archive",
+   "bytes": 9837,
+   "sha256": "a1d68c1d0ae4b372f418d089bb5d6bfd027b30b80f27e7d2e70ce06c3f0d14d5"
+  }
+ },
+ {
+  "slug": "chlorophyll",
+  "title": "Chlorophyll",
+  "author": "Steph Cherrywell",
+  "year": "2015",
+  "genre": "Science Fiction",
+  "licence": "",
+  "id": "a07f28e392913d7712d17e32988822de",
+  "engine": "glulx",
+  "pack": "chlorophyll.json",
+  "picture": "chlorophyll.webp",
+  "bytes": 8685095,
+  "version": "896e10e00d6b",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/glulx/chlorophyll.gblorb",
+   "from": "the IF Archive",
+   "bytes": 788992,
+   "sha256": "adac4966eb77eb7f88b0212014b6ca617bccca1458ecb13c086cdceb86baaa55"
+  }
+ },
+ {
+  "slug": "detective",
+  "title": "Detective",
+  "author": "Matt Barringer",
+  "year": "1993",
+  "genre": "Mystery",
+  "licence": "",
+  "id": "822655c9be83e292e06d3d3b1d6a9734",
+  "engine": "zmachine",
+  "pack": "detective.json",
+  "picture": "detective.webp",
+  "bytes": 3935994,
+  "version": "5dc53908e8fd",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/detective.z5",
+   "from": "the IF Archive",
+   "bytes": 108032,
+   "sha256": "f6b0b9b5f4ff8890ab481b11e63ea18350b43640c88a9b8c23d6a2b269f9a040"
+  }
+ },
+ {
+  "slug": "ditchday",
+  "title": "Ditch Day Drifter",
+  "author": "Michael J. Roberts",
+  "year": "1990",
+  "genre": "Collegiate",
+  "licence": "",
+  "id": "c15b8633ff25b25db1e61de870d19d68",
+  "engine": "tads2",
+  "pack": "ditchday.json",
+  "picture": "ditchday.webp",
+  "bytes": 12757503,
+  "version": "ae8bda6e8d5a",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/tads/ditchday.zip",
+   "from": "the IF Archive",
+   "bytes": 127622,
+   "sha256": "f0ee6a2e61b519e5a206a66668ad41263f93dea72022981351f9ec2edcad05b0"
+  }
+ },
+ {
+  "slug": "goldilocks",
+  "title": "Goldilocks is a FOX!",
+  "author": "J. J. Guest",
+  "year": "2002",
+  "genre": "Literary/Children's/Humour",
+  "licence": "",
+  "id": "d17cc041d40437bee391c2d97a59041f",
+  "engine": "adrift",
+  "pack": "goldilocks.json",
+  "picture": "goldilocks.webp",
+  "bytes": 6471944,
+  "version": "5e435cf22908",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/adrift/Goldilocks.zip",
+   "from": "the IF Archive",
+   "bytes": 56539,
+   "sha256": "55803f9dbd9279b5f9092a4889a3467fab91feb8032d9723b9733f95cb3ebcf6"
+  }
+ },
+ {
+  "slug": "guilty",
+  "title": "Guilty Bastards",
+  "author": "Kent Tessman",
+  "year": "1998",
+  "genre": "Mystery",
+  "licence": "",
+  "id": "71bccdcab8cd284ce171b68c5b3a1514",
+  "engine": "hugo",
+  "pack": "guilty.json",
+  "picture": "guilty.webp",
+  "bytes": 5955876,
+  "version": "1c095695cb50",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/hugo/guilty.hex",
+   "from": "the IF Archive",
+   "bytes": 246971,
+   "sha256": "6c3457beb17c380cbc5cc29ed1febb834178a6da7f878fe3ca914f764bb911e0"
+  }
+ },
+ {
+  "slug": "gunmute",
+  "title": "Gun Mute",
+  "author": "C.E.J. Pacian",
+  "year": "2008",
+  "genre": "Western",
+  "licence": "",
+  "id": "3baf0e8cc2039986748ff4d6b611c3c6",
+  "engine": "tads3",
+  "pack": "gunmute.json",
+  "picture": "gunmute.webp",
+  "bytes": 9739964,
+  "version": "b06c7af52202",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/tads/GunMute.t3",
+   "from": "the IF Archive",
+   "bytes": 713636,
+   "sha256": "dbe09bc0605bbb331446f9697a3718ee88ef7a9c0c3d33f2fb6da1392ce7ff8b"
+  }
+ },
+ {
+  "slug": "mrspepper",
+  "title": "Mrs. Pepper's Nasty Secret",
+  "author": "Jim Aikin and Eric Eve",
+  "year": "2008",
+  "genre": "Children's",
+  "licence": "",
+  "id": "6f2d3ce138885a3fcd0ccb57d6363ebf",
+  "engine": "tads3",
+  "pack": "mrspepper.json",
+  "picture": "mrspepper.webp",
+  "bytes": 4548655,
+  "version": "aac6bc6ed242",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/tads/MrsPepper.t3",
+   "from": "the IF Archive",
+   "bytes": 1118901,
+   "sha256": "79660bad24948125bb24ebe2c9bc7978f6d197dc3c5d86da412b19b9f58c005c"
+  }
+ },
+ {
+  "slug": "pastpresent",
+  "title": "Past Present",
+  "author": "Jim Nelson",
+  "year": "2022",
+  "genre": "Slice of life",
+  "licence": "",
+  "id": "390c250a2ea27258dcb407436ff15062",
+  "engine": "tads3",
+  "pack": "pastpresent.json",
+  "picture": "pastpresent.webp",
+  "bytes": 3264919,
+  "version": "8b44debdd91d",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/tads/pastpresent.t3",
+   "from": "the IF Archive",
+   "bytes": 1988734,
+   "sha256": "6ee8b6bdf9c8e1f6062589b6f1975af4de1851ab56a78351c9030244434bceaf"
+  }
+ },
+ {
+  "slug": "photopia",
+  "title": "Photopia",
+  "author": "Adam Cadre (as Opal O'Donnell)",
+  "year": "1998",
+  "genre": "Slice of life",
+  "licence": "",
+  "id": "95f0fc4260fcb93b8ff3fa05331ea03b",
+  "engine": "zmachine",
+  "pack": "photopia.json",
+  "picture": "photopia.webp",
+  "bytes": 11116816,
+  "version": "69e425836057",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/photopia.z5",
+   "from": "the IF Archive",
+   "bytes": 239616,
+   "sha256": "ba14a14dfdede4b7ad97846c13ca0ea07048334ac767649d9aa84add7fae20a5"
+  }
+ },
+ {
+  "slug": "rover",
+  "title": "Rover's Day Out",
+  "author": "Jack Welch and Ben Collins-Sussman",
+  "year": "2009",
+  "genre": "Science Fiction",
+  "licence": "",
+  "id": "3b0266e4a2d42175c99ec2738c9b67f0",
+  "engine": "glulx",
+  "pack": "rover.json",
+  "picture": "rover.webp",
+  "bytes": 2674917,
+  "version": "3f7796fb8cc7",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/glulx/Rover.gblorb",
+   "from": "the IF Archive",
+   "bytes": 1026560,
+   "sha256": "88362eb5e66a7f8a95d134d4c28f51ce461f91e7b3fca2f4cd7af0388ed861b3"
+  }
+ },
+ {
+  "slug": "spur",
+  "title": "Spur",
+  "author": "Kent Tessman",
+  "year": "1995",
+  "genre": "Western",
+  "licence": "",
+  "id": "3bf01b040605226e2ea8d24709b49f04",
+  "engine": "hugo",
+  "pack": "spur.json",
+  "picture": "spur.webp",
+  "bytes": 13081950,
+  "version": "e6022f8b9ce0",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/hugo/spur.hex",
+   "from": "the IF Archive",
+   "bytes": 185338,
+   "sha256": "bc62a858c20f41b18dc5aca7f864187346696edf94d689653644045200d2b162"
+  }
+ },
+ {
+  "slug": "zork1",
+  "title": "Zork I",
+  "author": "Marc Blank and Dave Lebling",
+  "year": "1980",
+  "genre": "Zorkian/Cave crawl",
+  "licence": "MIT",
+  "id": "b732a93a6244ddd92a9b9a3e3a46c687",
+  "engine": "zmachine",
+  "pack": "zork1.json",
+  "picture": "zork1.webp",
+  "bytes": 13923540,
+  "version": "e8230d63bd6d",
+  "story": {
+   "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork1.z5",
+   "from": "GitHub",
+   "bytes": 92160,
+   "sha256": "0ae5ac229e79094ff368b6669356444af0f35e21d862a1baaa546989085c15fd"
+  }
+ },
+ {
+  "slug": "zork2",
+  "title": "Zork II",
+  "author": "Dave Lebling, Marc Blank",
+  "year": "1981",
+  "genre": "Fantasy / Zorkian / Cave crawl",
+  "licence": "MIT",
+  "id": "5bcd91ee055e9bd42812617571be227b",
+  "engine": "zmachine",
+  "pack": "zork2.json",
+  "picture": "zork2.webp",
+  "bytes": 15006064,
+  "version": "dcf849245040",
+  "story": {
+   "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork2.z5",
+   "from": "GitHub",
+   "bytes": 92160,
+   "sha256": "abf145d22371f825f13388587d92632bcde90582698f774b896b123a90e1fb1e"
+  }
+ }
+]
