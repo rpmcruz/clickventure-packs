@@ -7,6 +7,8 @@ a game is chosen, and the game itself from where its author has put it.
 the names of places and things, and a few stock replies by which the app knows that something is not there.
 `games.json` is the list, with the address of each game.
 
+`music/` has recordings of the music that the app composes itself, for places that are calm, sad, eerie and so on.
+
 The pictures were made by an AI model from the descriptions in the games. They are not by the games' authors,
 who have nothing to do with this project.
 
