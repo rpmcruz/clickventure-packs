@@ -34,35 +34,13 @@
   "engine": "tads2",
   "pack": "babel.json",
   "picture": "babel.webp",
-  "bytes": 6187980,
-  "version": "fd8f602c47e1",
+  "bytes": 6657692,
+  "version": "7c6f142712c4",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/Babel31.gam",
    "from": "the IF Archive",
    "bytes": 465717,
    "sha256": "4da0dea410476017c452eeeb947ac60557924fe66771054c96c5fa11fc2ec271"
-  }
- },
- {
-  "slug": "beanstalk",
-  "title": "Beanstalk the and Jack",
-  "author": "David Welbourn",
-  "year": "2008",
-  "genre": "Children's/Fantasy",
-  "rating": 2.8,
-  "votes": 5,
-  "licence": "",
-  "id": "006e359b4f3aaad5fb8ebdd6c4b90b2e",
-  "engine": "adrift",
-  "pack": "beanstalk.json",
-  "picture": "beanstalk.webp",
-  "bytes": 1228361,
-  "version": "4135aebe43f1",
-  "story": {
-   "url": "https://ifarchive.org/if-archive/games/adrift/Beanstalk.taf",
-   "from": "the IF Archive",
-   "bytes": 9837,
-   "sha256": "a1d68c1d0ae4b372f418d089bb5d6bfd027b30b80f27e7d2e70ce06c3f0d14d5"
   }
  },
  {
@@ -85,50 +63,6 @@
    "from": "the IF Archive",
    "bytes": 788992,
    "sha256": "adac4966eb77eb7f88b0212014b6ca617bccca1458ecb13c086cdceb86baaa55"
-  }
- },
- {
-  "slug": "detective",
-  "title": "Detective",
-  "author": "Matt Barringer",
-  "year": "1993",
-  "genre": "Mystery",
-  "rating": 1.5,
-  "votes": 17,
-  "licence": "",
-  "id": "822655c9be83e292e06d3d3b1d6a9734",
-  "engine": "zmachine",
-  "pack": "detective.json",
-  "picture": "detective.webp",
-  "bytes": 3935994,
-  "version": "5dc53908e8fd",
-  "story": {
-   "url": "https://ifarchive.org/if-archive/games/zcode/detective.z5",
-   "from": "the IF Archive",
-   "bytes": 108032,
-   "sha256": "f6b0b9b5f4ff8890ab481b11e63ea18350b43640c88a9b8c23d6a2b269f9a040"
-  }
- },
- {
-  "slug": "ditchday",
-  "title": "Ditch Day Drifter",
-  "author": "Michael J. Roberts",
-  "year": "1990",
-  "genre": "Collegiate",
-  "rating": 3.2,
-  "votes": 22,
-  "licence": "",
-  "id": "c15b8633ff25b25db1e61de870d19d68",
-  "engine": "tads2",
-  "pack": "ditchday.json",
-  "picture": "ditchday.webp",
-  "bytes": 12757503,
-  "version": "ae8bda6e8d5a",
-  "story": {
-   "url": "https://ifarchive.org/if-archive/games/tads/ditchday.zip",
-   "from": "the IF Archive",
-   "bytes": 127622,
-   "sha256": "f0ee6a2e61b519e5a206a66668ad41263f93dea72022981351f9ec2edcad05b0"
   }
  },
  {
@@ -188,8 +122,8 @@
   "engine": "tads3",
   "pack": "gunmute.json",
   "picture": "gunmute.webp",
-  "bytes": 9739964,
-  "version": "b06c7af52202",
+  "bytes": 9428554,
+  "version": "f2f5d638e32c",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/GunMute.t3",
    "from": "the IF Archive",
@@ -210,8 +144,8 @@
   "engine": "tads3",
   "pack": "mrspepper.json",
   "picture": "mrspepper.webp",
-  "bytes": 4548655,
-  "version": "aac6bc6ed242",
+  "bytes": 4676908,
+  "version": "91fbe6d1baa9",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/MrsPepper.t3",
    "from": "the IF Archive",
@@ -254,8 +188,8 @@
   "engine": "zmachine",
   "pack": "photopia.json",
   "picture": "photopia.webp",
-  "bytes": 11116816,
-  "version": "69e425836057",
+  "bytes": 11122310,
+  "version": "9cb7f6f6a61d",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/photopia.z5",
    "from": "the IF Archive",
@@ -286,28 +220,6 @@
   }
  },
  {
-  "slug": "spur",
-  "title": "Spur",
-  "author": "Kent Tessman",
-  "year": "1995",
-  "genre": "Western",
-  "rating": 3.0,
-  "votes": 5,
-  "licence": "",
-  "id": "3bf01b040605226e2ea8d24709b49f04",
-  "engine": "hugo",
-  "pack": "spur.json",
-  "picture": "spur.webp",
-  "bytes": 13081950,
-  "version": "e6022f8b9ce0",
-  "story": {
-   "url": "https://ifarchive.org/if-archive/games/hugo/spur.hex",
-   "from": "the IF Archive",
-   "bytes": 185338,
-   "sha256": "bc62a858c20f41b18dc5aca7f864187346696edf94d689653644045200d2b162"
-  }
- },
- {
   "slug": "zork1",
   "title": "Zork I",
   "author": "Marc Blank and Dave Lebling",
@@ -320,8 +232,8 @@
   "engine": "zmachine",
   "pack": "zork1.json",
   "picture": "zork1.webp",
-  "bytes": 13923540,
-  "version": "e8230d63bd6d",
+  "bytes": 17323668,
+  "version": "4dd67bf3b714",
   "story": {
    "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork1.z5",
    "from": "GitHub",
@@ -342,8 +254,8 @@
   "engine": "zmachine",
   "pack": "zork2.json",
   "picture": "zork2.webp",
-  "bytes": 15006064,
-  "version": "dcf849245040",
+  "bytes": 15687421,
+  "version": "abab046f2072",
   "story": {
    "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork2.z5",
    "from": "GitHub",
