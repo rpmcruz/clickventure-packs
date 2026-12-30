@@ -25,6 +25,7 @@ who have nothing to do with this project.
 | Guilty Bastards | Kent Tessman | 1998 | [IF Archive](https://ifarchive.org/if-archive/games/hugo/guilty.hex) |
 | Gun Mute | C.E.J. Pacian | 2008 | [IF Archive](https://ifarchive.org/if-archive/games/tads/GunMute.t3) |
 | Hunger Daemon | Sean M. Shore | 2014 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/Hunger_Daemon.gblorb) |
+| Lost Pig | Admiral Jota | 2007 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/LostPig.z8) |
 | Mrs. Pepper's Nasty Secret | Jim Aikin and Eric Eve | 2008 | [IF Archive](https://ifarchive.org/if-archive/games/tads/MrsPepper.t3) |
 | Past Present | Jim Nelson | 2022 | [IF Archive](https://ifarchive.org/if-archive/games/tads/pastpresent.t3) |
 | Perdition's Flames | Michael J. Roberts | 1993 | [IF Archive](https://ifarchive.org/if-archive/games/tads/flames.zip) |

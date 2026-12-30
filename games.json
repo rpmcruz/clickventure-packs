@@ -242,6 +242,28 @@
   }
  },
  {
+  "slug": "lostpig",
+  "title": "Lost Pig",
+  "author": "Admiral Jota",
+  "year": "2007",
+  "genre": "Fantasy, Humor",
+  "rating": 4.5,
+  "votes": 537,
+  "licence": "CC BY-NC-ND 3.0",
+  "id": "aaf0b90fbb31717481c02832bf412070",
+  "engine": "zmachine",
+  "pack": "lostpig.json",
+  "picture": "lostpig.webp",
+  "bytes": 1917358,
+  "version": "85607503c5a1",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/LostPig.z8",
+   "from": "the IF Archive",
+   "bytes": 285184,
+   "sha256": "7bffe25e933aa22a2b1e9bfc8073bee5687d79a70394da19e50bfed5755368c4"
+  }
+ },
+ {
   "slug": "mrspepper",
   "title": "Mrs. Pepper's Nasty Secret",
   "author": "Jim Aikin and Eric Eve",
