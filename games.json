@@ -1,5 +1,27 @@
 [
  {
+  "slug": "905",
+  "title": "9:05",
+  "author": "Adam Cadre",
+  "year": "2000",
+  "genre": "Slice of life",
+  "rating": 4.0,
+  "votes": 577,
+  "licence": "",
+  "id": "4c5067169b834d247a30bb08d1039896",
+  "engine": "zmachine",
+  "pack": "905.json",
+  "picture": "905.webp",
+  "bytes": 1856253,
+  "version": "70433885e2d7",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/905.z5",
+   "from": "the IF Archive",
+   "bytes": 87040,
+   "sha256": "0f41ff7811668e236060b399ced1cd0481c1bb624a8876fc7e16dc58816f1ecb"
+  }
+ },
+ {
   "slug": "beautycold",
   "title": "A Beauty Cold and Austere",
   "author": "Mike Spivey",
@@ -12,13 +34,35 @@
   "engine": "glulx",
   "pack": "beautycold.json",
   "picture": "beautycold.webp",
-  "bytes": 16845910,
-  "version": "3eed920a7b93",
+  "bytes": 14356196,
+  "version": "9efb3af3930d",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/A_Beauty_Cold_and_Austere.gblorb",
    "from": "the IF Archive",
    "bytes": 2007296,
    "sha256": "8589b26ef96caf291f0f39ce8c5bb56441b41c34f71ddaeb1a6a7db40f57db92"
+  }
+ },
+ {
+  "slug": "anchor",
+  "title": "Anchorhead",
+  "author": "Michael Gentry",
+  "year": "1998",
+  "genre": "Horror",
+  "rating": 4.6,
+  "votes": 437,
+  "licence": "",
+  "id": "c043df8624e0e1e9fda92f1a74b6e402",
+  "engine": "zmachine",
+  "pack": "anchor.json",
+  "picture": "anchor.webp",
+  "bytes": 23142914,
+  "version": "75887ee7a809",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/anchor.z8",
+   "from": "the IF Archive",
+   "bytes": 520192,
+   "sha256": "c2f28a4ddd9367c260946926a33c73a4b0cc38b1f327646cc1202182a28a10ff"
   }
  },
  {
@@ -34,8 +78,8 @@
   "engine": "tads2",
   "pack": "babel.json",
   "picture": "babel.webp",
-  "bytes": 7023266,
-  "version": "7f0b922033f1",
+  "bytes": 6134966,
+  "version": "71b913b25aff",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/Babel31.gam",
    "from": "the IF Archive",
@@ -56,13 +100,57 @@
   "engine": "glulx",
   "pack": "chlorophyll.json",
   "picture": "chlorophyll.webp",
-  "bytes": 9128938,
-  "version": "6a4ee619f5a3",
+  "bytes": 7569276,
+  "version": "cf2bc5e4b1fd",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/chlorophyll.gblorb",
    "from": "the IF Archive",
    "bytes": 788992,
    "sha256": "adac4966eb77eb7f88b0212014b6ca617bccca1458ecb13c086cdceb86baaa55"
+  }
+ },
+ {
+  "slug": "curses",
+  "title": "Curses",
+  "author": "Graham Nelson",
+  "year": "1993",
+  "genre": "Haunted House/Historical/Travel/Time Travel",
+  "rating": 4.2,
+  "votes": 135,
+  "licence": "",
+  "id": "f06a42a29a5a4e6aa70958c9ae4c37cd",
+  "engine": "zmachine",
+  "pack": "curses.json",
+  "picture": "curses.webp",
+  "bytes": 27457036,
+  "version": "920c999f3053",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/curses.z5",
+   "from": "the IF Archive",
+   "bytes": 259072,
+   "sha256": "330100bf1c1ab8ed64065ceb58145ebb87cb6faef5b331fbc6684be4f14fe7da"
+  }
+ },
+ {
+  "slug": "dawn",
+  "title": "Fallacy of Dawn",
+  "author": "Robb Sherwin",
+  "year": "2001",
+  "genre": "Science Fiction",
+  "rating": 4.4,
+  "votes": 19,
+  "licence": "",
+  "id": "59e99345d2f49574278b2622756acd11",
+  "engine": "hugo",
+  "pack": "dawn.json",
+  "picture": "dawn.webp",
+  "bytes": 39193112,
+  "version": "288df534639b",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/hugo/dawn.zip",
+   "from": "the IF Archive",
+   "bytes": 730694,
+   "sha256": "10b27ec43177b3a2364bc3689c67ee4656b24a38f0c74c8846bec51e107b33e9"
   }
  },
  {
@@ -122,13 +210,35 @@
   "engine": "tads3",
   "pack": "gunmute.json",
   "picture": "gunmute.webp",
-  "bytes": 9600385,
-  "version": "4dccdf4b3062",
+  "bytes": 7342067,
+  "version": "254c4216ffe0",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/GunMute.t3",
    "from": "the IF Archive",
    "bytes": 713636,
    "sha256": "dbe09bc0605bbb331446f9697a3718ee88ef7a9c0c3d33f2fb6da1392ce7ff8b"
+  }
+ },
+ {
+  "slug": "hungerdaemon",
+  "title": "Hunger Daemon",
+  "author": "Sean M. Shore",
+  "year": "2014",
+  "genre": "Humor",
+  "rating": 4.1,
+  "votes": 67,
+  "licence": "",
+  "id": "ca7be8ea0905601148690bcd227a8367",
+  "engine": "glulx",
+  "pack": "hungerdaemon.json",
+  "picture": "hungerdaemon.webp",
+  "bytes": 5200907,
+  "version": "07da806ae228",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/glulx/Hunger_Daemon.gblorb",
+   "from": "the IF Archive",
+   "bytes": 950016,
+   "sha256": "05ed0526a9a00ea8051e181867ea45848d3e612ec7c9016c53b49823f1d0a5ce"
   }
  },
  {
@@ -166,13 +276,35 @@
   "engine": "tads3",
   "pack": "pastpresent.json",
   "picture": "pastpresent.webp",
-  "bytes": 4166333,
-  "version": "8f67e3f139ef",
+  "bytes": 3742272,
+  "version": "58cafb54ce8b",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/pastpresent.t3",
    "from": "the IF Archive",
    "bytes": 1988734,
    "sha256": "6ee8b6bdf9c8e1f6062589b6f1975af4de1851ab56a78351c9030244434bceaf"
+  }
+ },
+ {
+  "slug": "flames",
+  "title": "Perdition's Flames",
+  "author": "Michael J. Roberts",
+  "year": "1993",
+  "genre": "Afterlife/Satire",
+  "rating": 4.1,
+  "votes": 24,
+  "licence": "",
+  "id": "77e1fd6393d2e5fd5514e2d1f144921e",
+  "engine": "tads2",
+  "pack": "flames.json",
+  "picture": "flames.webp",
+  "bytes": 21089483,
+  "version": "594dd5cf99c4",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/tads/flames.zip",
+   "from": "the IF Archive",
+   "bytes": 334065,
+   "sha256": "f7f46a64c66c7835b8cbbae4fef97f966e3369e5ea8c81ae8fd594b12c6ce3b0"
   }
  },
  {
@@ -188,8 +320,8 @@
   "engine": "zmachine",
   "pack": "photopia.json",
   "picture": "photopia.webp",
-  "bytes": 11971661,
-  "version": "36002085c8d3",
+  "bytes": 7464353,
+  "version": "65a6c40cf5b9",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/photopia.z5",
    "from": "the IF Archive",
@@ -217,6 +349,50 @@
    "from": "the IF Archive",
    "bytes": 1026560,
    "sha256": "88362eb5e66a7f8a95d134d4c28f51ce461f91e7b3fca2f4cd7af0388ed861b3"
+  }
+ },
+ {
+  "slug": "superluminal",
+  "title": "Superluminal Vagrant Twin",
+  "author": "C.E.J. Pacian",
+  "year": "2016",
+  "genre": "Science Fiction",
+  "rating": 4.6,
+  "votes": 156,
+  "licence": "",
+  "id": "374abb418d1b2a744445c7163fc655ea",
+  "engine": "glulx",
+  "pack": "superluminal.json",
+  "picture": "superluminal.webp",
+  "bytes": 26149657,
+  "version": "b449a78861e7",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/glulx/Superluminal_Vagrant_Twin.gblorb",
+   "from": "the IF Archive",
+   "bytes": 989952,
+   "sha256": "8c84deba580db7b3dee5ce2599e28de77b96ba7b2c00b20dcc81161babb61272"
+  }
+ },
+ {
+  "slug": "worldsapart",
+  "title": "Worlds Apart",
+  "author": "Suzanne Britton",
+  "year": "1999",
+  "genre": "Fantasy",
+  "rating": 4.5,
+  "votes": 93,
+  "licence": "",
+  "id": "d4f2c670824fcd4236e0d6a3037082e9",
+  "engine": "tads2",
+  "pack": "worldsapart.json",
+  "picture": "worldsapart.webp",
+  "bytes": 21441287,
+  "version": "38f1bca6892a",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/tads/worlds.zip",
+   "from": "the IF Archive",
+   "bytes": 1172497,
+   "sha256": "c27fa244afdf1370d6c5e79663edbcfab3957fc8c2b3a77da94e167a1031fecc"
   }
  },
  {
