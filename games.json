@@ -154,50 +154,6 @@
   }
  },
  {
-  "slug": "goldilocks",
-  "title": "Goldilocks is a FOX!",
-  "author": "J. J. Guest",
-  "year": "2002",
-  "genre": "Literary/Children's/Humour",
-  "rating": 3.6,
-  "votes": 11,
-  "licence": "",
-  "id": "d17cc041d40437bee391c2d97a59041f",
-  "engine": "adrift",
-  "pack": "goldilocks.json",
-  "picture": "goldilocks.webp",
-  "bytes": 6486632,
-  "version": "509f928118f8",
-  "story": {
-   "url": "https://ifarchive.org/if-archive/games/adrift/Goldilocks.zip",
-   "from": "the IF Archive",
-   "bytes": 56539,
-   "sha256": "55803f9dbd9279b5f9092a4889a3467fab91feb8032d9723b9733f95cb3ebcf6"
-  }
- },
- {
-  "slug": "guilty",
-  "title": "Guilty Bastards",
-  "author": "Kent Tessman",
-  "year": "1998",
-  "genre": "Mystery",
-  "rating": 3.7,
-  "votes": 6,
-  "licence": "",
-  "id": "71bccdcab8cd284ce171b68c5b3a1514",
-  "engine": "hugo",
-  "pack": "guilty.json",
-  "picture": "guilty.webp",
-  "bytes": 6370848,
-  "version": "99dd15d3f09d",
-  "story": {
-   "url": "https://ifarchive.org/if-archive/games/hugo/guilty.hex",
-   "from": "the IF Archive",
-   "bytes": 246971,
-   "sha256": "6c3457beb17c380cbc5cc29ed1febb834178a6da7f878fe3ca914f764bb911e0"
-  }
- },
- {
   "slug": "gunmute",
   "title": "Gun Mute",
   "author": "C.E.J. Pacian",
@@ -264,28 +220,6 @@
   }
  },
  {
-  "slug": "mrspepper",
-  "title": "Mrs. Pepper's Nasty Secret",
-  "author": "Jim Aikin and Eric Eve",
-  "year": "2008",
-  "genre": "Children's",
-  "rating": 3.6,
-  "votes": 39,
-  "licence": "",
-  "id": "6f2d3ce138885a3fcd0ccb57d6363ebf",
-  "engine": "tads3",
-  "pack": "mrspepper.json",
-  "picture": "mrspepper.webp",
-  "bytes": 4494406,
-  "version": "9035df18f7c9",
-  "story": {
-   "url": "https://ifarchive.org/if-archive/games/tads/MrsPepper.t3",
-   "from": "the IF Archive",
-   "bytes": 1118901,
-   "sha256": "79660bad24948125bb24ebe2c9bc7978f6d197dc3c5d86da412b19b9f58c005c"
-  }
- },
- {
   "slug": "pastpresent",
   "title": "Past Present",
   "author": "Jim Nelson",
@@ -349,28 +283,6 @@
    "from": "the IF Archive",
    "bytes": 239616,
    "sha256": "ba14a14dfdede4b7ad97846c13ca0ea07048334ac767649d9aa84add7fae20a5"
-  }
- },
- {
-  "slug": "rover",
-  "title": "Rover's Day Out",
-  "author": "Jack Welch and Ben Collins-Sussman",
-  "year": "2009",
-  "genre": "Science Fiction",
-  "rating": 3.8,
-  "votes": 58,
-  "licence": "",
-  "id": "3b0266e4a2d42175c99ec2738c9b67f0",
-  "engine": "glulx",
-  "pack": "rover.json",
-  "picture": "rover.webp",
-  "bytes": 2518861,
-  "version": "1cfbf79069fa",
-  "story": {
-   "url": "https://ifarchive.org/if-archive/games/glulx/Rover.gblorb",
-   "from": "the IF Archive",
-   "bytes": 1026560,
-   "sha256": "88362eb5e66a7f8a95d134d4c28f51ce461f91e7b3fca2f4cd7af0388ed861b3"
   }
  },
  {
