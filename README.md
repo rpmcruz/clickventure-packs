@@ -27,7 +27,9 @@ who have nothing to do with this project.
 | Past Present | Jim Nelson | 2022 | [IF Archive](https://ifarchive.org/if-archive/games/tads/pastpresent.t3) |
 | Perdition's Flames | Michael J. Roberts | 1993 | [IF Archive](https://ifarchive.org/if-archive/games/tads/flames.zip) |
 | Photopia | Adam Cadre (as Opal O'Donnell) | 1998 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/photopia.z5) |
+| Savoir-Faire | Emily Short | 2002 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/Savoir-Faire.zblorb) |
 | Superluminal Vagrant Twin | C.E.J. Pacian | 2016 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/Superluminal_Vagrant_Twin.gblorb) |
+| The Wizard Sniffer | Buster Hudson | 2017 | [IF Archive](https://ifarchive.org/if-archive/games/competition2017/The%20Wizard%20Sniffer/The_Wizard_Sniffer.gblorb) |
 | Worlds Apart | Suzanne Britton | 1999 | [IF Archive](https://ifarchive.org/if-archive/games/tads/worlds.zip) |
 | Zork I | Marc Blank and Dave Lebling | 1980 | [GitHub](https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork1.z5) |
 | Zork II | Dave Lebling, Marc Blank | 1981 | [GitHub](https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork2.z5) |

@@ -286,6 +286,28 @@
   }
  },
  {
+  "slug": "savoir",
+  "title": "Savoir-Faire",
+  "author": "Emily Short",
+  "year": "2002",
+  "genre": "Fantasy",
+  "rating": 4.5,
+  "votes": 141,
+  "licence": "",
+  "id": "3e1d168e3bcc6be13e7cc562ef9650c4",
+  "engine": "zmachine",
+  "pack": "savoir.json",
+  "picture": "savoir.webp",
+  "bytes": 11753398,
+  "version": "471626af3c3e",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/Savoir-Faire.zblorb",
+   "from": "the IF Archive",
+   "bytes": 309760,
+   "sha256": "1b82d924011979d54795b0e5b03855d57231f4819623c501fc47e1665770577a"
+  }
+ },
+ {
   "slug": "superluminal",
   "title": "Superluminal Vagrant Twin",
   "author": "C.E.J. Pacian",
@@ -305,6 +327,28 @@
    "from": "the IF Archive",
    "bytes": 989952,
    "sha256": "8c84deba580db7b3dee5ce2599e28de77b96ba7b2c00b20dcc81161babb61272"
+  }
+ },
+ {
+  "slug": "sniffer",
+  "title": "The Wizard Sniffer",
+  "author": "Buster Hudson",
+  "year": "2017",
+  "genre": "Fantasy",
+  "rating": 4.6,
+  "votes": 155,
+  "licence": "",
+  "id": "5c76c7f56a7ea3f59dd50dd11d21b1b1",
+  "engine": "glulx",
+  "pack": "sniffer.json",
+  "picture": "sniffer.webp",
+  "bytes": 6290030,
+  "version": "e7f7430a9927",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/competition2017/The%20Wizard%20Sniffer/The_Wizard_Sniffer.gblorb",
+   "from": "the IF Archive",
+   "bytes": 1147904,
+   "sha256": "4622b283d6e89bf18dee059c6fe6f1c1767663d2321cf6955c0edb6637f3bd4e"
   }
  },
  {
