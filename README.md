@@ -19,6 +19,7 @@ who have nothing to do with this project.
 | Anchorhead | Michael Gentry | 1998 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/anchor.z8) |
 | Babel | Ian Finley | 1997 | [IF Archive](https://ifarchive.org/if-archive/games/tads/Babel31.gam) |
 | Chlorophyll | Steph Cherrywell | 2015 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/chlorophyll.gblorb) |
+| Christminster | Gareth Rees | 1995 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/minster.z5) |
 | Curses | Graham Nelson | 1993 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/curses.z5) |
 | Fallacy of Dawn | Robb Sherwin | 2001 | [IF Archive](https://ifarchive.org/if-archive/games/hugo/dawn.zip) |
 | Gun Mute | C.E.J. Pacian | 2008 | [IF Archive](https://ifarchive.org/if-archive/games/tads/GunMute.t3) |

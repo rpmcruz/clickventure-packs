@@ -110,6 +110,28 @@
   }
  },
  {
+  "slug": "minster",
+  "title": "Christminster",
+  "author": "Gareth Rees",
+  "year": "1995",
+  "genre": "Collegiate/Mystery",
+  "rating": 4.0,
+  "votes": 90,
+  "licence": "",
+  "id": "e343b97402ea4220bf19bb3fe39ae008",
+  "engine": "zmachine",
+  "pack": "minster.json",
+  "picture": "minster.webp",
+  "bytes": 14781956,
+  "version": "4a16f46267a9",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/minster.z5",
+   "from": "the IF Archive",
+   "bytes": 228352,
+   "sha256": "41172c8e152229cde7a90aa78b04d2882223c8ba161cc67716a1660e26ea3cd1"
+  }
+ },
+ {
   "slug": "curses",
   "title": "Curses",
   "author": "Graham Nelson",
@@ -474,8 +496,8 @@
   "engine": "zmachine",
   "pack": "zork2.json",
   "picture": "zork2.webp",
-  "bytes": 13257178,
-  "version": "001ec762cc51",
+  "bytes": 12458888,
+  "version": "f71b0aa2f619",
   "story": {
    "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork2.z5",
    "from": "GitHub",
