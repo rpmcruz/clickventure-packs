@@ -166,8 +166,8 @@
   "engine": "zmachine",
   "pack": "curses.json",
   "picture": "curses.webp",
-  "bytes": 27461429,
-  "version": "790e3bde26dd",
+  "bytes": 26660635,
+  "version": "19b3c7e62c13",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/curses.z5",
    "from": "the IF Archive",
