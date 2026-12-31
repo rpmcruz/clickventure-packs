@@ -132,6 +132,28 @@
   }
  },
  {
+  "slug": "advent",
+  "title": "Colossal Cave Adventure",
+  "author": "William Crowther and Donald Woods",
+  "year": "1976",
+  "genre": "Cave crawl",
+  "rating": 3.5,
+  "votes": 105,
+  "licence": "",
+  "id": "ee2242e155fd8910921b0f8e04019a3a",
+  "engine": "zmachine",
+  "pack": "advent.json",
+  "picture": "advent.webp",
+  "bytes": 14119531,
+  "version": "899688c376c9",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/Advent.z5",
+   "from": "the IF Archive",
+   "bytes": 138240,
+   "sha256": "6179b5d5b17d692ec83fe64101ff8e4092390166c2b05063e7310eb976b93ea0"
+  }
+ },
+ {
   "slug": "curses",
   "title": "Curses",
   "author": "Graham Nelson",
