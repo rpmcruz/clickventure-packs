@@ -342,8 +342,8 @@
   "engine": "glulx",
   "pack": "superluminal.json",
   "picture": "superluminal.webp",
-  "bytes": 26154917,
-  "version": "ebf749d60a45",
+  "bytes": 25375362,
+  "version": "5f8e82b50256",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/Superluminal_Vagrant_Twin.gblorb",
    "from": "the IF Archive",
@@ -452,8 +452,8 @@
   "engine": "zmachine",
   "pack": "zork1.json",
   "picture": "zork1.webp",
-  "bytes": 15374462,
-  "version": "c0adb2912077",
+  "bytes": 14254573,
+  "version": "ac198fb35605",
   "story": {
    "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork1.z5",
    "from": "GitHub",
