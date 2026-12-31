@@ -254,8 +254,8 @@
   "engine": "tads2",
   "pack": "flames.json",
   "picture": "flames.webp",
-  "bytes": 21093726,
-  "version": "ba68ef2bf3c5",
+  "bytes": 20500334,
+  "version": "34727c7a6800",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/flames.zip",
    "from": "the IF Archive",
@@ -430,8 +430,8 @@
   "engine": "tads2",
   "pack": "worldsapart.json",
   "picture": "worldsapart.webp",
-  "bytes": 21974020,
-  "version": "9504cbc93b33",
+  "bytes": 21973832,
+  "version": "6604147cd721",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/worlds.zip",
    "from": "the IF Archive",
