@@ -374,6 +374,28 @@
   }
  },
  {
+  "slug": "violet",
+  "title": "Violet",
+  "author": "Jeremy Freese",
+  "year": "2008",
+  "genre": "Romance, Slice of life, Collegiate",
+  "rating": 4.4,
+  "votes": 428,
+  "licence": "",
+  "id": "8bbdea7fc901af316cb358d673c2359e",
+  "engine": "zmachine",
+  "pack": "violet.json",
+  "picture": "violet.webp",
+  "bytes": 655367,
+  "version": "7b47213258e1",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/Violet.zblorb",
+   "from": "the IF Archive",
+   "bytes": 445440,
+   "sha256": "f102d8f688b81abe0ee61292fec92d383fe39785188575e0beb203c1086a1a1d"
+  }
+ },
+ {
   "slug": "worldsapart",
   "title": "Worlds Apart",
   "author": "Suzanne Britton",
