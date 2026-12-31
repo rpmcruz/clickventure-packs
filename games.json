@@ -188,8 +188,8 @@
   "engine": "glulx",
   "pack": "hungerdaemon.json",
   "picture": "hungerdaemon.webp",
-  "bytes": 5206343,
-  "version": "2deb950e936c",
+  "bytes": 4616008,
+  "version": "bf3004edd722",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/Hunger_Daemon.gblorb",
    "from": "the IF Archive",
