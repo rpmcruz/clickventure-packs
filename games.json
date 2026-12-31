@@ -56,8 +56,8 @@
   "engine": "zmachine",
   "pack": "anchor.json",
   "picture": "anchor.webp",
-  "bytes": 23147457,
-  "version": "861242589c4b",
+  "bytes": 22520660,
+  "version": "5f230cdae461",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/anchor.z8",
    "from": "the IF Archive",
