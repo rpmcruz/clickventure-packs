@@ -342,8 +342,8 @@
   "engine": "zmachine",
   "pack": "zork1.json",
   "picture": "zork1.webp",
-  "bytes": 17256249,
-  "version": "a460c61fe8ed",
+  "bytes": 15370459,
+  "version": "7ee78e22d73c",
   "story": {
    "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork1.z5",
    "from": "GitHub",
@@ -364,8 +364,8 @@
   "engine": "zmachine",
   "pack": "zork2.json",
   "picture": "zork2.webp",
-  "bytes": 17009553,
-  "version": "538e6b67843b",
+  "bytes": 13252729,
+  "version": "1752d0279ce3",
   "story": {
    "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork2.z5",
    "from": "GitHub",
