@@ -210,8 +210,8 @@
   "engine": "zmachine",
   "pack": "lostpig.json",
   "picture": "lostpig.webp",
-  "bytes": 1917358,
-  "version": "85607503c5a1",
+  "bytes": 1917121,
+  "version": "4a3a23f43248",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/LostPig.z8",
    "from": "the IF Archive",
