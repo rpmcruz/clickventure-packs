@@ -374,6 +374,28 @@
   }
  },
  {
+  "slug": "toby",
+  "title": "Toby's Nose",
+  "author": "Chandler Groover",
+  "year": "2015",
+  "genre": "Mystery",
+  "rating": 4.5,
+  "votes": 139,
+  "licence": "",
+  "id": "38938de669680dc3e0bab816458f6733",
+  "engine": "glulx",
+  "pack": "toby.json",
+  "picture": "toby.webp",
+  "bytes": 1905289,
+  "version": "c87ebfcbff9e",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/glulx/Toby's%20Nose.zip",
+   "from": "the IF Archive",
+   "bytes": 1597952,
+   "sha256": "92a554d8b92110824b73d11c076961f3b5b395e1028a275858eebc0daca5d103"
+  }
+ },
+ {
   "slug": "violet",
   "title": "Violet",
   "author": "Jeremy Freese",

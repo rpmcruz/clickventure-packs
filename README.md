@@ -31,6 +31,7 @@ who have nothing to do with this project.
 | Spider and Web | Andrew Plotkin | 1998 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/Tangle.z5) |
 | Superluminal Vagrant Twin | C.E.J. Pacian | 2016 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/Superluminal_Vagrant_Twin.gblorb) |
 | The Wizard Sniffer | Buster Hudson | 2017 | [IF Archive](https://ifarchive.org/if-archive/games/competition2017/The%20Wizard%20Sniffer/The_Wizard_Sniffer.gblorb) |
+| Toby's Nose | Chandler Groover | 2015 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/Toby's%20Nose.zip) |
 | Violet | Jeremy Freese | 2008 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/Violet.zblorb) |
 | Worlds Apart | Suzanne Britton | 1999 | [IF Archive](https://ifarchive.org/if-archive/games/tads/worlds.zip) |
 | Zork I | Marc Blank and Dave Lebling | 1980 | [GitHub](https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork1.z5) |
