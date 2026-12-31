@@ -430,8 +430,8 @@
   "engine": "tads2",
   "pack": "worldsapart.json",
   "picture": "worldsapart.webp",
-  "bytes": 21446097,
-  "version": "b99a9a24ac2b",
+  "bytes": 21974020,
+  "version": "9504cbc93b33",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/worlds.zip",
    "from": "the IF Archive",
