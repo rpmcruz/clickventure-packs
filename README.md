@@ -28,6 +28,7 @@ who have nothing to do with this project.
 | Perdition's Flames | Michael J. Roberts | 1993 | [IF Archive](https://ifarchive.org/if-archive/games/tads/flames.zip) |
 | Photopia | Adam Cadre (as Opal O'Donnell) | 1998 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/photopia.z5) |
 | Savoir-Faire | Emily Short | 2002 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/Savoir-Faire.zblorb) |
+| Spider and Web | Andrew Plotkin | 1998 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/Tangle.z5) |
 | Superluminal Vagrant Twin | C.E.J. Pacian | 2016 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/Superluminal_Vagrant_Twin.gblorb) |
 | The Wizard Sniffer | Buster Hudson | 2017 | [IF Archive](https://ifarchive.org/if-archive/games/competition2017/The%20Wizard%20Sniffer/The_Wizard_Sniffer.gblorb) |
 | Worlds Apart | Suzanne Britton | 1999 | [IF Archive](https://ifarchive.org/if-archive/games/tads/worlds.zip) |
