@@ -320,8 +320,8 @@
   "engine": "zmachine",
   "pack": "spider.json",
   "picture": "spider.webp",
-  "bytes": 3675320,
-  "version": "666e7154a5d1",
+  "bytes": 3273226,
+  "version": "68db5eba166c",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Tangle.z5",
    "from": "the IF Archive",
