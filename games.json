@@ -254,8 +254,8 @@
   "engine": "tads3",
   "pack": "gunmute.json",
   "picture": "gunmute.webp",
-  "bytes": 7588494,
-  "version": "4bd5c0823f86",
+  "bytes": 8910955,
+  "version": "da229787c0e1",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/GunMute.t3",
    "from": "the IF Archive",
@@ -276,8 +276,8 @@
   "engine": "glulx",
   "pack": "hungerdaemon.json",
   "picture": "hungerdaemon.webp",
-  "bytes": 4866616,
-  "version": "b1fdddcc9c77",
+  "bytes": 4989034,
+  "version": "48ab6e1c8a1a",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/Hunger_Daemon.gblorb",
    "from": "the IF Archive",
@@ -496,8 +496,8 @@
   "engine": "glulx",
   "pack": "toby.json",
   "picture": "toby.webp",
-  "bytes": 2218293,
-  "version": "89964b4adf11",
+  "bytes": 1861015,
+  "version": "e50248256617",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/Toby's%20Nose.zip",
    "from": "the IF Archive",
