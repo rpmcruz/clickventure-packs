@@ -34,8 +34,8 @@
   "engine": "glulx",
   "pack": "beautycold.json",
   "picture": "beautycold.webp",
-  "bytes": 14308097,
-  "version": "9bd9ff7722d0",
+  "bytes": 13808192,
+  "version": "4258febf59c2",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/A_Beauty_Cold_and_Austere.gblorb",
    "from": "the IF Archive",
@@ -56,8 +56,8 @@
   "engine": "zmachine",
   "pack": "anchor.json",
   "picture": "anchor.webp",
-  "bytes": 22523300,
-  "version": "e5af065bfa14",
+  "bytes": 23009552,
+  "version": "eb168986343f",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/anchor.z8",
    "from": "the IF Archive",
@@ -364,8 +364,8 @@
   "engine": "tads2",
   "pack": "flames.json",
   "picture": "flames.webp",
-  "bytes": 20251211,
-  "version": "35c3f8f18848",
+  "bytes": 20577457,
+  "version": "abddc9f84fe8",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/flames.zip",
    "from": "the IF Archive",
@@ -540,8 +540,8 @@
   "engine": "tads2",
   "pack": "worldsapart.json",
   "picture": "worldsapart.webp",
-  "bytes": 21973832,
-  "version": "6604147cd721",
+  "bytes": 22040624,
+  "version": "bf2a23b58563",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/worlds.zip",
    "from": "the IF Archive",
