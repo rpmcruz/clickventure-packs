@@ -100,8 +100,8 @@
   "engine": "glulx",
   "pack": "chlorophyll.json",
   "picture": "chlorophyll.webp",
-  "bytes": 7572459,
-  "version": "a3f936d2b3e1",
+  "bytes": 7763768,
+  "version": "19ee77b95bc6",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/chlorophyll.gblorb",
    "from": "the IF Archive",
