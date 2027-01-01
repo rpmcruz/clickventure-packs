@@ -320,8 +320,8 @@
   "engine": "zmachine",
   "pack": "lostpig.json",
   "picture": "lostpig.webp",
-  "bytes": 1946691,
-  "version": "d3600bc6468c",
+  "bytes": 1947737,
+  "version": "f8c29564f16f",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/LostPig.z8",
    "from": "the IF Archive",
@@ -519,7 +519,7 @@
   "pack": "violet.json",
   "picture": "violet.webp",
   "bytes": 629746,
-  "version": "050bd78309cd",
+  "version": "841b24a5d700",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Violet.zblorb",
    "from": "the IF Archive",
