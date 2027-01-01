@@ -25,6 +25,7 @@ who have nothing to do with this project.
 | Fallacy of Dawn | Robb Sherwin | 2001 | [IF Archive](https://ifarchive.org/if-archive/games/hugo/dawn.zip) |
 | Gun Mute | C.E.J. Pacian | 2008 | [IF Archive](https://ifarchive.org/if-archive/games/tads/GunMute.t3) |
 | Hunger Daemon | Sean M. Shore | 2014 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/Hunger_Daemon.gblorb) |
+| Jigsaw | Graham Nelson | 1995 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/Jigsaw.z8) |
 | Lost Pig | Admiral Jota | 2007 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/LostPig.z8) |
 | Past Present | Jim Nelson | 2022 | [IF Archive](https://ifarchive.org/if-archive/games/tads/pastpresent.t3) |
 | Perdition's Flames | Michael J. Roberts | 1993 | [IF Archive](https://ifarchive.org/if-archive/games/tads/flames.zip) |

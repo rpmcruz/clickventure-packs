@@ -242,6 +242,28 @@
   }
  },
  {
+  "slug": "jigsaw",
+  "title": "Jigsaw",
+  "author": "Graham Nelson",
+  "year": "1995",
+  "genre": "Time Travel/Historical/Romance",
+  "rating": 4.1,
+  "votes": 85,
+  "licence": "",
+  "id": "1bf8b3f6edbffb0f83bb61dbb56dd17d",
+  "engine": "zmachine",
+  "pack": "jigsaw.json",
+  "picture": "jigsaw.webp",
+  "bytes": 31919648,
+  "version": "a697add18578",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/zcode/Jigsaw.z8",
+   "from": "the IF Archive",
+   "bytes": 304640,
+   "sha256": "1776c051db9cc3ceccd876e0cc8808188494db06957c231a9f27bc61e3f16fcf"
+  }
+ },
+ {
   "slug": "lostpig",
   "title": "Lost Pig",
   "author": "Admiral Jota",
