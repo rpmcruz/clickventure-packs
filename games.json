@@ -342,8 +342,8 @@
   "engine": "tads3",
   "pack": "pastpresent.json",
   "picture": "pastpresent.webp",
-  "bytes": 3607851,
-  "version": "28aa7d927479",
+  "bytes": 3595095,
+  "version": "fce807f72976",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/pastpresent.t3",
    "from": "the IF Archive",
@@ -386,8 +386,8 @@
   "engine": "zmachine",
   "pack": "photopia.json",
   "picture": "photopia.webp",
-  "bytes": 8006058,
-  "version": "fc433cdc76c5",
+  "bytes": 8233209,
+  "version": "22fb88b06d6b",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/photopia.z5",
    "from": "the IF Archive",
@@ -408,8 +408,8 @@
   "engine": "zmachine",
   "pack": "savoir.json",
   "picture": "savoir.webp",
-  "bytes": 10782823,
-  "version": "294aaaaac711",
+  "bytes": 11069796,
+  "version": "f616df3bf618",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Savoir-Faire.zblorb",
    "from": "the IF Archive",
@@ -430,8 +430,8 @@
   "engine": "zmachine",
   "pack": "spider.json",
   "picture": "spider.webp",
-  "bytes": 4396018,
-  "version": "1b47b9e433d7",
+  "bytes": 4373024,
+  "version": "950c31b14a44",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Tangle.z5",
    "from": "the IF Archive",
