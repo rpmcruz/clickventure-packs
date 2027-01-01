@@ -21,7 +21,9 @@ who have nothing to do with this project.
 | Chlorophyll | Steph Cherrywell | 2015 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/chlorophyll.gblorb) |
 | Christminster | Gareth Rees | 1995 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/minster.z5) |
 | Colossal Cave Adventure | William Crowther and Donald Woods | 1976 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/Advent.z5) |
+| Counterfeit Monkey | Emily Short | 2012 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/CounterfeitMonkey.gblorb) |
 | Curses | Graham Nelson | 1993 | [IF Archive](https://ifarchive.org/if-archive/games/zcode/curses.z5) |
+| Eat Me | Chandler Groover | 2017 | [IF Archive](https://ifarchive.org/if-archive/games/competition2017/Eat%20Me/Eat%20Me/Gblorb.zip) |
 | Fallacy of Dawn | Robb Sherwin | 2001 | [IF Archive](https://ifarchive.org/if-archive/games/hugo/dawn.zip) |
 | Gun Mute | C.E.J. Pacian | 2008 | [IF Archive](https://ifarchive.org/if-archive/games/tads/GunMute.t3) |
 | Hunger Daemon | Sean M. Shore | 2014 | [IF Archive](https://ifarchive.org/if-archive/games/glulx/Hunger_Daemon.gblorb) |

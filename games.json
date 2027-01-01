@@ -12,8 +12,8 @@
   "engine": "zmachine",
   "pack": "905.json",
   "picture": "905.webp",
-  "bytes": 1568711,
-  "version": "8f404a88f847",
+  "bytes": 1476181,
+  "version": "385a5db6f3ad",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/905.z5",
    "from": "the IF Archive",
@@ -154,6 +154,28 @@
   }
  },
  {
+  "slug": "monkey",
+  "title": "Counterfeit Monkey",
+  "author": "Emily Short",
+  "year": "2012",
+  "genre": "Espionage",
+  "rating": 4.8,
+  "votes": 306,
+  "licence": "",
+  "id": "ecc26d08304e24f89e9997d49a2ac3d6",
+  "engine": "glulx",
+  "pack": "monkey.json",
+  "picture": "monkey.webp",
+  "bytes": 37427527,
+  "version": "f08b85a4b184",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/glulx/CounterfeitMonkey.gblorb",
+   "from": "the IF Archive",
+   "bytes": 7907072,
+   "sha256": "212b2c75d1dfc4bc6b210ec8311e97cb462865b418e2c263de6e0bd079432a9f"
+  }
+ },
+ {
   "slug": "curses",
   "title": "Curses",
   "author": "Graham Nelson",
@@ -176,6 +198,28 @@
   }
  },
  {
+  "slug": "eatme",
+  "title": "Eat Me",
+  "author": "Chandler Groover",
+  "year": "2017",
+  "genre": "Fantasy",
+  "rating": 4.6,
+  "votes": 125,
+  "licence": "",
+  "id": "57b7f4822b47547bcd59e091291656af",
+  "engine": "glulx",
+  "pack": "eatme.json",
+  "picture": "eatme.webp",
+  "bytes": 7325484,
+  "version": "d87a255c1b1c",
+  "story": {
+   "url": "https://ifarchive.org/if-archive/games/competition2017/Eat%20Me/Eat%20Me/Gblorb.zip",
+   "from": "the IF Archive",
+   "bytes": 1667584,
+   "sha256": "3ce7c884b617338f607a578706a10b27eb6932a960b4071b6b314c1cec2b86b7"
+  }
+ },
+ {
   "slug": "dawn",
   "title": "Fallacy of Dawn",
   "author": "Robb Sherwin",
@@ -188,8 +232,8 @@
   "engine": "hugo",
   "pack": "dawn.json",
   "picture": "dawn.webp",
-  "bytes": 40404222,
-  "version": "ed186950b5d1",
+  "bytes": 39253827,
+  "version": "e502d6525c8a",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/hugo/dawn.zip",
    "from": "the IF Archive",
@@ -210,8 +254,8 @@
   "engine": "tads3",
   "pack": "gunmute.json",
   "picture": "gunmute.webp",
-  "bytes": 8312244,
-  "version": "e9a513cda084",
+  "bytes": 7588494,
+  "version": "4bd5c0823f86",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/GunMute.t3",
    "from": "the IF Archive",
@@ -232,8 +276,8 @@
   "engine": "glulx",
   "pack": "hungerdaemon.json",
   "picture": "hungerdaemon.webp",
-  "bytes": 4616008,
-  "version": "bf3004edd722",
+  "bytes": 4866616,
+  "version": "b1fdddcc9c77",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/Hunger_Daemon.gblorb",
    "from": "the IF Archive",
@@ -298,8 +342,8 @@
   "engine": "tads3",
   "pack": "pastpresent.json",
   "picture": "pastpresent.webp",
-  "bytes": 3889697,
-  "version": "aea8332ffe59",
+  "bytes": 3607851,
+  "version": "28aa7d927479",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/pastpresent.t3",
    "from": "the IF Archive",
@@ -342,8 +386,8 @@
   "engine": "zmachine",
   "pack": "photopia.json",
   "picture": "photopia.webp",
-  "bytes": 7470854,
-  "version": "275c76254e91",
+  "bytes": 8006058,
+  "version": "fc433cdc76c5",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/photopia.z5",
    "from": "the IF Archive",
@@ -364,8 +408,8 @@
   "engine": "zmachine",
   "pack": "savoir.json",
   "picture": "savoir.webp",
-  "bytes": 12429197,
-  "version": "f2fe419b2c81",
+  "bytes": 10761369,
+  "version": "557016f7b8b8",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Savoir-Faire.zblorb",
    "from": "the IF Archive",
@@ -386,8 +430,8 @@
   "engine": "zmachine",
   "pack": "spider.json",
   "picture": "spider.webp",
-  "bytes": 3273226,
-  "version": "68db5eba166c",
+  "bytes": 4396018,
+  "version": "1b47b9e433d7",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Tangle.z5",
    "from": "the IF Archive",
@@ -452,8 +496,8 @@
   "engine": "glulx",
   "pack": "toby.json",
   "picture": "toby.webp",
-  "bytes": 1905289,
-  "version": "c87ebfcbff9e",
+  "bytes": 2218293,
+  "version": "89964b4adf11",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/Toby's%20Nose.zip",
    "from": "the IF Archive",
@@ -474,8 +518,8 @@
   "engine": "zmachine",
   "pack": "violet.json",
   "picture": "violet.webp",
-  "bytes": 655367,
-  "version": "7b47213258e1",
+  "bytes": 629746,
+  "version": "050bd78309cd",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Violet.zblorb",
    "from": "the IF Archive",
