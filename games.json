@@ -548,5 +548,27 @@
    "bytes": 92160,
    "sha256": "abf145d22371f825f13388587d92632bcde90582698f774b896b123a90e1fb1e"
   }
+ },
+ {
+  "slug": "zork3",
+  "title": "Zork III",
+  "author": "Dave Lebling, Marc Blank",
+  "year": "1982",
+  "genre": "Fantasy / Zorkian / Cave crawl",
+  "rating": 3.9,
+  "votes": 84,
+  "licence": "MIT",
+  "id": "ffda9ee2d428fa2fa8e75a1914ff6959",
+  "engine": "zmachine",
+  "pack": "zork3.json",
+  "picture": "zork3.webp",
+  "bytes": 8374279,
+  "version": "577eb30d9ae0",
+  "story": {
+   "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork3.z5",
+   "from": "GitHub",
+   "bytes": 92160,
+   "sha256": "dce7e6f757fb8379dea9da9c13cdda5412ba03fa9b70d79fb6b8c7faf5970692"
+  }
  }
 ]
