@@ -34,8 +34,8 @@
   "engine": "glulx",
   "pack": "beautycold.json",
   "picture": "beautycold.webp",
-  "bytes": 13808192,
-  "version": "4258febf59c2",
+  "bytes": 13047559,
+  "version": "e9c0fcadce98",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/A_Beauty_Cold_and_Austere.gblorb",
    "from": "the IF Archive",
@@ -474,8 +474,8 @@
   "engine": "glulx",
   "pack": "sniffer.json",
   "picture": "sniffer.webp",
-  "bytes": 6652459,
-  "version": "a24b4aee89b0",
+  "bytes": 6377614,
+  "version": "e1063e18ff00",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/competition2017/The%20Wizard%20Sniffer/The_Wizard_Sniffer.gblorb",
    "from": "the IF Archive",
