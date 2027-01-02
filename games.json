@@ -232,8 +232,8 @@
   "engine": "hugo",
   "pack": "dawn.json",
   "picture": "dawn.webp",
-  "bytes": 39931142,
-  "version": "6ce0032db407",
+  "bytes": 40164281,
+  "version": "38c2085b244b",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/hugo/dawn.zip",
    "from": "the IF Archive",
@@ -298,8 +298,8 @@
   "engine": "zmachine",
   "pack": "jigsaw.json",
   "picture": "jigsaw.webp",
-  "bytes": 32319789,
-  "version": "fa88860c04d9",
+  "bytes": 32515238,
+  "version": "93ab2ceffdd0",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Jigsaw.z8",
    "from": "the IF Archive",
