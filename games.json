@@ -78,8 +78,8 @@
   "engine": "tads2",
   "pack": "babel.json",
   "picture": "babel.webp",
-  "bytes": 6008333,
-  "version": "febda8ffd9a3",
+  "bytes": 6262352,
+  "version": "a13136223d4a",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/Babel31.gam",
    "from": "the IF Archive",
@@ -100,8 +100,8 @@
   "engine": "glulx",
   "pack": "chlorophyll.json",
   "picture": "chlorophyll.webp",
-  "bytes": 8002764,
-  "version": "67fe8a0ff111",
+  "bytes": 7930292,
+  "version": "4e00d45eff09",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/chlorophyll.gblorb",
    "from": "the IF Archive",
@@ -210,8 +210,8 @@
   "engine": "glulx",
   "pack": "eatme.json",
   "picture": "eatme.webp",
-  "bytes": 7448388,
-  "version": "5eb8e05386b0",
+  "bytes": 7445803,
+  "version": "68eaf681a83e",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/competition2017/Eat%20Me/Eat%20Me/Gblorb.zip",
    "from": "the IF Archive",
@@ -364,8 +364,8 @@
   "engine": "tads2",
   "pack": "flames.json",
   "picture": "flames.webp",
-  "bytes": 20577457,
-  "version": "abddc9f84fe8",
+  "bytes": 20495489,
+  "version": "f796589ce22e",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/flames.zip",
    "from": "the IF Archive",
