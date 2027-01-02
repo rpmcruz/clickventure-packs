@@ -78,8 +78,8 @@
   "engine": "tads2",
   "pack": "babel.json",
   "picture": "babel.webp",
-  "bytes": 6262352,
-  "version": "a13136223d4a",
+  "bytes": 6223951,
+  "version": "7226ee51d5c6",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/Babel31.gam",
    "from": "the IF Archive",
@@ -166,8 +166,8 @@
   "engine": "glulx",
   "pack": "monkey.json",
   "picture": "monkey.webp",
-  "bytes": 37466880,
-  "version": "171636ac65f0",
+  "bytes": 38770954,
+  "version": "736ae5d3667e",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/CounterfeitMonkey.gblorb",
    "from": "the IF Archive",
@@ -430,8 +430,8 @@
   "engine": "zmachine",
   "pack": "spider.json",
   "picture": "spider.webp",
-  "bytes": 4377649,
-  "version": "753026ec76d6",
+  "bytes": 4376854,
+  "version": "33b8a12d9eec",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Tangle.z5",
    "from": "the IF Archive",
