@@ -320,8 +320,8 @@
   "engine": "zmachine",
   "pack": "lostpig.json",
   "picture": "lostpig.webp",
-  "bytes": 1947737,
-  "version": "f8c29564f16f",
+  "bytes": 1779034,
+  "version": "cb3fea4ec101",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/LostPig.z8",
    "from": "the IF Archive",
@@ -518,8 +518,8 @@
   "engine": "zmachine",
   "pack": "violet.json",
   "picture": "violet.webp",
-  "bytes": 629746,
-  "version": "841b24a5d700",
+  "bytes": 627998,
+  "version": "a628b424348d",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Violet.zblorb",
    "from": "the IF Archive",
@@ -562,8 +562,8 @@
   "engine": "zmachine",
   "pack": "zork1.json",
   "picture": "zork1.webp",
-  "bytes": 14417180,
-  "version": "cd3b62433ce7",
+  "bytes": 14980233,
+  "version": "bc0a64f0765b",
   "story": {
    "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork1.z5",
    "from": "GitHub",
