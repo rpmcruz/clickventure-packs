@@ -12,8 +12,8 @@
   "engine": "zmachine",
   "pack": "905.json",
   "picture": "905.webp",
-  "bytes": 1476181,
-  "version": "385a5db6f3ad",
+  "bytes": 1446697,
+  "version": "6b2af284668f",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/905.z5",
    "from": "the IF Archive",
@@ -254,8 +254,8 @@
   "engine": "tads3",
   "pack": "gunmute.json",
   "picture": "gunmute.webp",
-  "bytes": 8910955,
-  "version": "da229787c0e1",
+  "bytes": 8538333,
+  "version": "9fea140b7725",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/GunMute.t3",
    "from": "the IF Archive",
@@ -276,8 +276,8 @@
   "engine": "glulx",
   "pack": "hungerdaemon.json",
   "picture": "hungerdaemon.webp",
-  "bytes": 4989034,
-  "version": "48ab6e1c8a1a",
+  "bytes": 5105640,
+  "version": "e38084199bcb",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/Hunger_Daemon.gblorb",
    "from": "the IF Archive",
@@ -430,8 +430,8 @@
   "engine": "zmachine",
   "pack": "spider.json",
   "picture": "spider.webp",
-  "bytes": 4373024,
-  "version": "950c31b14a44",
+  "bytes": 4377649,
+  "version": "753026ec76d6",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Tangle.z5",
    "from": "the IF Archive",
