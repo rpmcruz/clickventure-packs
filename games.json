@@ -122,8 +122,8 @@
   "engine": "zmachine",
   "pack": "minster.json",
   "picture": "minster.webp",
-  "bytes": 14341375,
-  "version": "d990e2800c49",
+  "bytes": 13956384,
+  "version": "a2dd0b0a399e",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/minster.z5",
    "from": "the IF Archive",
@@ -144,8 +144,8 @@
   "engine": "zmachine",
   "pack": "advent.json",
   "picture": "advent.webp",
-  "bytes": 14295394,
-  "version": "d55d204d3baf",
+  "bytes": 14501075,
+  "version": "8df32cbf1891",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Advent.z5",
    "from": "the IF Archive",
@@ -188,8 +188,8 @@
   "engine": "zmachine",
   "pack": "curses.json",
   "picture": "curses.webp",
-  "bytes": 26460413,
-  "version": "0c62f358780f",
+  "bytes": 26401674,
+  "version": "fc4e6feb5a1c",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/curses.z5",
    "from": "the IF Archive",
@@ -606,8 +606,8 @@
   "engine": "zmachine",
   "pack": "zork3.json",
   "picture": "zork3.webp",
-  "bytes": 8335986,
-  "version": "8a1c480bed8e",
+  "bytes": 8192026,
+  "version": "a6bea98b8b0c",
   "story": {
    "url": "https://raw.githubusercontent.com/BYU-PCCL/z-machine-games/master/jericho-game-suite/zork3.z5",
    "from": "GitHub",
