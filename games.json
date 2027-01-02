@@ -342,8 +342,8 @@
   "engine": "tads3",
   "pack": "pastpresent.json",
   "picture": "pastpresent.webp",
-  "bytes": 3595095,
-  "version": "fce807f72976",
+  "bytes": 3604402,
+  "version": "22ad6c70ed3b",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/tads/pastpresent.t3",
    "from": "the IF Archive",
@@ -386,8 +386,8 @@
   "engine": "zmachine",
   "pack": "photopia.json",
   "picture": "photopia.webp",
-  "bytes": 8233209,
-  "version": "22fb88b06d6b",
+  "bytes": 7804586,
+  "version": "321cdcba9b2e",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/photopia.z5",
    "from": "the IF Archive",
@@ -408,8 +408,8 @@
   "engine": "zmachine",
   "pack": "savoir.json",
   "picture": "savoir.webp",
-  "bytes": 11069796,
-  "version": "f616df3bf618",
+  "bytes": 10685872,
+  "version": "a3fb37754f81",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/zcode/Savoir-Faire.zblorb",
    "from": "the IF Archive",
@@ -496,8 +496,8 @@
   "engine": "glulx",
   "pack": "toby.json",
   "picture": "toby.webp",
-  "bytes": 1861015,
-  "version": "e50248256617",
+  "bytes": 1536002,
+  "version": "082b4fefbd7c",
   "story": {
    "url": "https://ifarchive.org/if-archive/games/glulx/Toby's%20Nose.zip",
    "from": "the IF Archive",
